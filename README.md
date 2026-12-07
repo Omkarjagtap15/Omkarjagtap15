@@ -175,7 +175,7 @@ Full-Stack Engineer building scalable backend systems, AI-powered products, and 
 
 ---
 
-#### 📈 [FinPulse — Dynamic Exposure & Liquidity Risk Monitor](https://github.com/Omkarjagtap15/FinPulse)
+#### 📈 [FinPulse – AI-Driven Liquidity Risk Intelligence Platform](https://github.com/Omkarjagtap15/FinPulse)
 *Proactive predictive risk intelligence platform forecasting banking liquidity distress 30 days ahead.*
 
 - **Predictive Time-Series Analytics**: Developed predictive models using **Holt-Winters Exponential Smoothing** across 1,000 retail banking profiles in 8 behavioral segments, identifying distress trends weeks before overdraft breaches occur.
