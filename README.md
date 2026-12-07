@@ -168,7 +168,7 @@ Full-Stack Engineer building scalable backend systems, AI-powered products, and 
 
 `React` `Node.js` `Express` `Tailwind CSS` `PostgreSQL (Neon)` `OpenAI` `Gemini` `Clerk`
 
-[💻 Source Code](https://github.com/Omkarjagtap15/QuickAI)
+ [🌐 Live Demo](https://quick-ai-nine-chi.vercel.app/ai) &nbsp;•&nbsp; [💻 Source Code](https://github.com/Omkarjagtap15/QuickAI)
 
 ---
 
