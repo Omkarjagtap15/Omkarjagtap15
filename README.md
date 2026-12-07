@@ -114,61 +114,65 @@ Full-Stack Engineer building scalable backend systems, AI-powered products, and 
 <tr>
 <td width="50%" valign="top">
 
-#### 🤖 Emplo AI
+### 🤖 Emplo AI
 **Backend Developer (Intern)**  
-*Oct 2025 – Dec 2025*
+*Dec 2025 – Mar 2026*
 
-- Built an end-to-end AI technical interviewing platform in **React & Node.js** with LLM evaluation pipelines, reducing initial recruiter screening workload by **70%**.
-- Architected a low-latency 3-stage voice processing pipeline (STT, LLM inference, TTS) with **FFmpeg** audio transcoding, cutting feedback latency to **< 800ms**.
-- Engineered **6 RESTful APIs** backed by indexed **MongoDB** schemas for analytics and session replays across **100+ active sessions**.
+- Optimized a streaming **STT–LLM–TTS voice-interview pipeline**, reducing p95 time-to-first-audio from **2,400 ms to 950 ms** through incremental response generation and audio chunking.
+- Improved valid LLM assessment generation from **90% to 98%** using JSON Schema validation, bounded retries, and fallback handling.
+- Built **MongoDB schemas and REST APIs** for session replay and analytics. Compound indexing and cursor pagination reduced p95 query latency from **180 ms to 65 ms** across **50K records and 100 concurrent sessions**.
 
-`Node.js` `Express` `MongoDB` `FFmpeg` `LLMs`
+`Node.js` `Express.js` `MongoDB` `REST APIs` `LLM Pipelines`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🏢 Rootform Consultancy
-**Full-Stack Developer (Freelance)**  
+### 🏢 Rootform Consultancy
+**Freelance Full-Stack Developer**  
 *Jun 2026 – Jul 2026*
 
-- Architected and deployed a responsive Jamstack web app using **React 19**, **Vite**, and **Tailwind CSS**, integrated with **Sanity headless CMS** for modular, client-controlled content delivery.
-- Engineered a zero-cost serverless backend on **Google Apps Script** & **Google Sheets** for validated form ingestion and email alerts (**$0 infrastructure cost**).
-- Solved CORS preflight constraints via a custom `text/plain` payload protocol paired with defensive JSON validation, honeypot anti-spam, and rate throttling.
+- Architected and deployed a production **Jamstack website** using React 19, Vite, and Tailwind CSS, integrated with Sanity headless CMS for modular content management.
+- Engineered a **zero-cost serverless backend** using Google Apps Script and Google Sheets for validated form submissions and automated email alerts.
+- Resolved Google Apps Script **CORS preflight limitations** using a custom `text/plain` payload strategy and defensive JSON parsing, alongside honeypot-based spam detection and submission throttling.
 
-`React 19` `Vite` `Tailwind CSS` `Sanity CMS` `Apps Script`
+`React 19` `Vite` `Tailwind CSS` `Sanity CMS` `Google Apps Script` `Google Sheets`
 
 </td>
 </tr>
 </table>
 
----
+
+
 
 ### 📁 Featured Projects
 
-#### 🎬 [Cinemate — AI-Powered Movie Discovery & Recommendation Engine](https://github.com/Omkarjagtap15/Cinemate)
-*Production movie intelligence platform featuring sub-15ms Redis caching and AI vector discovery.*
+#### 🎬 [Cinemate — AI Movie Search Platform](https://github.com/Omkarjagtap15/Cinemate)
 
-- **Vector Semantic Search**: Implemented high-precision semantic search using **PostgreSQL `pgvector`** and 1536-dimensional OpenAI embeddings, delivering sub-50ms cosine-similarity ranking with deterministic fallback.
-- **Single-Flight Request Coalescing**: Built multi-tier Redis caching with custom single-flight Promise deduplication, eliminating the *thundering herd* effect, cutting upstream API traffic by **75%+**, and reducing P95 latency from 450ms to **under 15ms**.
-- **Asynchronous Queue Pipeline**: Designed a **BullMQ 3-queue pipeline** for catalog ingestion, embeddings, and recommendations with 3x worker concurrency and exponential backoff (processing **280+ movies per cycle**).
-- **Security & Telemetry**: Built an administrative latency telemetry console with sliding-window rate limiting (20 req/min). *(Demo telemetry dashboard available on request).*
+*AI-powered movie discovery platform combining semantic search, vector embeddings, personalized recommendations, and scalable background processing.*
 
-`Next.js` `Node.js` `Express` `PostgreSQL` `pgvector` `Redis` `BullMQ` `OpenAI` `Docker`
+- **Semantic Search:** Built an AI-powered semantic search engine using **PostgreSQL pgvector** and 1536-dimensional OpenAI embeddings, with deterministic fallback for API failures, achieving **sub-50ms cosine-similarity ranking**.
+- **Redis Caching & Optimization:** Implemented Redis caching with custom single-flight request coalescing, reducing upstream API calls by **75%+** and P95 latency from **450ms to under 15ms**.
+- **Background Job Processing:** Designed a **BullMQ 3-queue pipeline** for movie ingestion, embedding generation, and recommendations, with 3x worker concurrency and exponential-backoff retries, processing **280+ movies per cycle**.
+- **Observability & Security:** Instrumented a real-time observability dashboard tracking P50–P99 latency percentiles and sliding-window rate limiting (20 req/min), secured through **Clerk-based RBAC**.
+
+`React` `Node.js` `Express` `PostgreSQL` `pgvector` `Redis` `BullMQ` `OpenAI` `Clerk`
 
 [🌐 Live Demo](https://cinemate-jktz.onrender.com) &nbsp;•&nbsp; [💻 Source Code](https://github.com/Omkarjagtap15/Cinemate)
 
 ---
 
-#### ⚡ [QuickAI — Multi-Modal AI SaaS Productivity Platform](https://github.com/Omkarjagtap15/QuickAI)
-*Multi-modal AI workspace featuring provider-agnostic LLM swapping, PDF extraction, and tiered subscriptions.*
+#### ⚡ [QuickAI — AI-Powered SaaS Platform](https://github.com/Omkarjagtap15/QuickAI)
 
-- **Provider-Agnostic LLM Layer**: Architected a pluggable abstraction layer adapting the OpenAI SDK to Google Gemini endpoints, allowing dynamic provider switching with **zero controller-code changes**.
-- **Tier-Based Access Control**: Built plan-aware authorization middleware using Clerk JWTs, gating 6 AI productivity tools and tracking free quotas directly in user metadata without extra database roundtrips.
-- **Multi-Modal Document Processing**: Orchestrated Gemini, ClipDrop, and Cloudinary pipelines behind a unified controller, handling image transformations and serverless PDF text parsing (`pdf-parse`).
+*Full-stack AI SaaS platform combining multiple AI productivity tools with subscription-based access, usage metering, and reliable asynchronous processing.*
 
-`React` `Node.js` `Express` `Tailwind CSS` `PostgreSQL (Neon)` `OpenAI` `Gemini` `Clerk`
+- **AI Productivity Tools:** Built a full-stack AI SaaS with **6 tools** covering article and title generation, image generation, background and object removal, and resume review, supporting free and premium plans through Clerk.
+- **Concurrency & Quota Enforcement:** Fixed a free-tier quota race where 18–34 of 50 concurrent requests bypassed a 10-request limit using atomic PostgreSQL updates, achieving **zero leaks across 20 k6 runs**. Optimized authentication P95 from **215ms to 12ms** by removing per-request Clerk API calls.
+- **Asynchronous Processing & Reliability:** Moved slow AI operations to a **BullMQ/Redis pipeline** using HTTP 202 responses and Server-Sent Events (SSE), with retries, Opossum circuit breaking, and stalled-job recovery. Reduced initial HTTP response time from **5.4s to 45ms** and improved job success from **70% to 99.4%** under 30% injected provider failure.
+- **Database & Feed Optimization:** Replaced array-based likes with a normalized, indexed PostgreSQL schema and keyset pagination, achieving **zero lost updates under 200 concurrent likes** (approximately 30% were previously lost) and reducing feed query latency from **128ms to 1.8ms at 100K rows**.
 
- [🌐 Live Demo](https://quick-ai-nine-chi.vercel.app/ai) &nbsp;•&nbsp; [💻 Source Code](https://github.com/Omkarjagtap15/QuickAI)
+`React` `Node.js` `Express` `PostgreSQL` `Redis` `BullMQ` `Clerk` `Gemini API` `k6` `Vercel`
+
+[🌐 Live Demo](https://quick-ai-nine-chi.vercel.app/ai) &nbsp;•&nbsp; [💻 Source Code](https://github.com/Omkarjagtap15/QuickAI)
 
 ---
 
@@ -227,7 +231,7 @@ Awarded **3× G.P. Birla Scholarship** for academic excellence.
 
 #### 💡 Beyond Code
 
-- ♟️ **Competitive Programming**: LeetCode Knight (1874 rating, 750+ solved)
+- ♟️ **Competitive Programming**: LeetCode Guardian (2100 rating, 750+ solved)
 - ⚙️ **Systems & AI**: Exploring distributed systems and LLM workflows
 - 🏃 **Fitness & Wellness**: Running, endurance training, and long walks
 - 🛠️ **Developer Tooling**: Crafting scripts and automating developer workflows
