@@ -7,10 +7,9 @@
 <p align="center">
   <a href="https://github.com/Omkarjagtap15"><img src="https://img.shields.io/badge/GitHub-Omkarjagtap15-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   &nbsp;•&nbsp;
-  <a href="https://linkedin.com/in/omkar-jagtap-"><img src="https://img.shields.io/badge/LinkedIn-Omkar%20Jagtap-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  &nbsp;•&nbsp;
-  <a href="https://leetcode.com"><img src="https://img.shields.io/badge/LeetCode-Knight%20(1874)-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/omkar-j-n/"><img src="https://img.shields.io/badge/LinkedIn-Omkar%20Jagtap-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn - Omkar Jagtap" /></a>
+&nbsp;•&nbsp;
+ <a href="https://leetcode.com"><img src="https://img.shields.io/badge/LeetCode-Guardian%20(Top%201%25)-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode Guardian - Top 1%" /></a>
   <a href="mailto:omkarjagtap708@gmail.com"><img src="https://img.shields.io/badge/Email-omkarjagtap708%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -251,10 +250,14 @@ Always open to discussing software engineering roles, distributed systems, AI ar
 <p align="center">
   <a href="https://github.com/Omkarjagtap15"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   &nbsp;
-  <a href="https://linkedin.com/in/omkar-jagtap-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://leetcode.com"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  &nbsp;
+<a href="https://www.linkedin.com/in/omkar-j-n/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://leetcode.com/u/OMKAR_j_13/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+&nbsp;
   <a href="mailto:omkarjagtap708@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
